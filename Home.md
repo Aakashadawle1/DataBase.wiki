@@ -1,0 +1,2 @@
+Welcome to the DataBase wiki!
+![DataBase](https://www.google.co.in/search?q=database+management+system+images&client=ubuntu&channel=fs&dcr=0&tbm=isch&source=iu&ictx=1&fir=RgXkhuVmazQt0M%253A%252CHuYuWel5OvXiMM%252C_&usg=__suz80a6GwFZ47SNhpuZC_Z2AnDA%3D&sa=X&ved=0ahUKEwizz5XoufbZAhUHOo8KHT1kCtEQ9QEIODAI#imgrc=jCl3TrkTynOJBM:)
